@@ -1,7 +1,7 @@
 url: https://searxng.canine.tools/
-status: down
-code: 502
-responseTime: 74
-lastUpdated: 2026-11-29T13:14:09.580Z
+status: up
+code: 200
+responseTime: 57
+lastUpdated: 2026-11-29T13:25:46.464Z
 startTime: 2025-10-13T18:02:18.055Z
 generator: Upptime <https://github.com/upptime/upptime>
