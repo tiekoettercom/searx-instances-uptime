@@ -1,7 +1,7 @@
 url: https://failsearx.culturanerd.it/
-status: up
-code: 200
-responseTime: 640
-lastUpdated: 2026-12-05T07:00:55.902Z
+status: down
+code: 502
+responseTime: 280
+lastUpdated: 2026-12-06T03:04:16.909Z
 startTime: 2026-04-02T14:00:37.632Z
 generator: Upptime <https://github.com/upptime/upptime>
