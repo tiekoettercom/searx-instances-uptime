@@ -1,7 +1,7 @@
 url: https://search.utilibre.org/
-status: up
-code: 200
-responseTime: 653
-lastUpdated: 2026-12-07T03:57:27.526Z
+status: down
+code: 502
+responseTime: 422
+lastUpdated: 2026-12-07T12:31:50.221Z
 startTime: 2026-10-26T07:14:04.459Z
 generator: Upptime <https://github.com/upptime/upptime>
