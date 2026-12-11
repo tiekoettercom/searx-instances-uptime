@@ -1,7 +1,7 @@
 url: https://www.isci.si/
-status: up
-code: 200
-responseTime: 557
-lastUpdated: 2026-12-11T12:02:14.264Z
+status: down
+code: 504
+responseTime: 30511
+lastUpdated: 2026-12-11T21:10:18.452Z
 startTime: 2026-09-18T18:08:43.087Z
 generator: Upptime <https://github.com/upptime/upptime>
