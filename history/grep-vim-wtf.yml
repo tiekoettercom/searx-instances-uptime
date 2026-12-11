@@ -1,7 +1,7 @@
 url: https://grep.vim.wtf/
-status: up
-code: 200
-responseTime: 451
-lastUpdated: 2026-12-09T07:24:41.536Z
+status: down
+code: 500
+responseTime: 295
+lastUpdated: 2026-12-11T03:49:39.191Z
 startTime: 2025-12-20T19:00:20.944Z
 generator: Upptime <https://github.com/upptime/upptime>
