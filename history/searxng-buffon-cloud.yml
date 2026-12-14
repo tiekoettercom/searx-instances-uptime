@@ -1,7 +1,7 @@
 url: https://searxng.buffon.cloud/
-status: up
-code: 200
-responseTime: 581
-lastUpdated: 2026-12-14T10:27:22.820Z
+status: down
+code: 504
+responseTime: 30493
+lastUpdated: 2026-12-14T12:48:57.779Z
 startTime: 2026-08-15T14:07:29.386Z
 generator: Upptime <https://github.com/upptime/upptime>
