@@ -445,9 +445,9 @@
     "slug": "opnxng-com",
     "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "74.79%",
-    "uptimeWeek": "78.97%",
-    "uptimeMonth": "95.16%",
+    "uptimeDay": "74.41%",
+    "uptimeWeek": "78.91%",
+    "uptimeMonth": "95.15%",
     "uptimeYear": "99.60%",
     "time": 1082,
     "timeDay": 620,
@@ -461,7 +461,7 @@
       "2026-12-15": 366,
       "2026-12-16": 362,
       "2026-12-17": 356,
-      "2026-12-18": 362
+      "2026-12-18": 367
     }
   },
   {
@@ -470,11 +470,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/oziway.net.ico",
     "slug": "oziway-net",
     "status": "down",
-    "uptime": "97.49%",
-    "uptimeDay": "78.91%",
-    "uptimeWeek": "80.97%",
-    "uptimeMonth": "95.57%",
-    "uptimeYear": "97.49%",
+    "uptime": "97.48%",
+    "uptimeDay": "78.53%",
+    "uptimeWeek": "80.91%",
+    "uptimeMonth": "95.55%",
+    "uptimeYear": "97.48%",
     "time": 911,
     "timeDay": 926,
     "timeWeek": 910,
@@ -488,7 +488,7 @@
       "2026-12-15": 379,
       "2026-12-16": 319,
       "2026-12-17": 383,
-      "2026-12-18": 305
+      "2026-12-18": 311
     }
   },
   {
@@ -909,8 +909,8 @@
     "status": "down",
     "uptime": "99.23%",
     "uptimeDay": "50.77%",
-    "uptimeWeek": "74.99%",
-    "uptimeMonth": "94.22%",
+    "uptimeWeek": "74.94%",
+    "uptimeMonth": "94.21%",
     "uptimeYear": "99.05%",
     "time": 310,
     "timeDay": 386,
@@ -933,7 +933,7 @@
       "2026-12-15": 584,
       "2026-12-16": 290,
       "2026-12-17": 370,
-      "2026-12-18": 672
+      "2026-12-18": 678
     }
   },
   {
@@ -2970,7 +2970,7 @@
       "2026-04-01": 9,
       "2026-09-12": 474,
       "2026-09-13": 62,
-      "2026-12-18": 1407,
+      "2026-12-18": 1412,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -3071,7 +3071,7 @@
     "slug": "searxng-wuemeli-com",
     "status": "up",
     "uptime": "97.14%",
-    "uptimeDay": "14.34%",
+    "uptimeDay": "14.73%",
     "uptimeWeek": "76.11%",
     "uptimeMonth": "94.04%",
     "uptimeYear": "97.14%",
