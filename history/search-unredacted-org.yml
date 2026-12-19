@@ -1,7 +1,7 @@
 url: https://search.unredacted.org/
-status: up
-code: 200
-responseTime: 228
-lastUpdated: 2026-12-18T23:16:15.732Z
+status: down
+code: 504
+responseTime: 30468
+lastUpdated: 2026-12-19T13:27:36.685Z
 startTime: 2025-11-04T11:01:12.433Z
 generator: Upptime <https://github.com/upptime/upptime>
