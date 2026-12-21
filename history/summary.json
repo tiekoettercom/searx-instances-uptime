@@ -468,15 +468,15 @@
     "url": "https://oziway.net/",
     "icon": "https://icons.duckduckgo.com/ip3/oziway.net.ico",
     "slug": "oziway-net",
-    "status": "down",
+    "status": "up",
     "uptime": "97.35%",
-    "uptimeDay": "82.46%",
-    "uptimeWeek": "78.65%",
-    "uptimeMonth": "95.09%",
+    "uptimeDay": "82.13%",
+    "uptimeWeek": "78.60%",
+    "uptimeMonth": "95.08%",
     "uptimeYear": "97.35%",
     "time": 953,
-    "timeDay": 1489,
-    "timeWeek": 1009,
+    "timeDay": 1462,
+    "timeWeek": 1008,
     "timeMonth": 966,
     "timeYear": 953,
     "dailyMinutesDown": {
@@ -486,7 +486,7 @@
       "2026-12-18": 343,
       "2026-12-19": 316,
       "2026-12-20": 312,
-      "2026-12-21": 202
+      "2026-12-21": 207
     }
   },
   {
@@ -561,9 +561,9 @@
     "slug": "sear-lurx-net",
     "status": "down",
     "uptime": "98.70%",
-    "uptimeDay": "83.17%",
-    "uptimeWeek": "97.60%",
-    "uptimeMonth": "99.31%",
+    "uptimeDay": "81.99%",
+    "uptimeWeek": "97.43%",
+    "uptimeMonth": "99.27%",
     "uptimeYear": "98.70%",
     "time": 469,
     "timeDay": 3221,
@@ -618,7 +618,7 @@
       "2026-11-10": 69,
       "2026-12-03": 42,
       "2026-12-09": 19,
-      "2026-12-21": 242
+      "2026-12-21": 259
     }
   },
   {
@@ -840,7 +840,7 @@
     "uptime": "99.46%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.52%",
+    "uptimeMonth": "91.55%",
     "uptimeYear": "98.98%",
     "time": 624,
     "timeDay": 0,
@@ -1437,11 +1437,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/search.privacyredirect.com.ico",
     "slug": "search-privacyredirect-com",
     "status": "down",
-    "uptime": "24.11%",
+    "uptime": "24.13%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "25.47%",
+    "uptimeYear": "25.49%",
     "time": 717,
     "timeDay": 0,
     "timeWeek": 789,
@@ -2158,11 +2158,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/searx.rajimayur.me.ico",
     "slug": "searx-rajimayur-me",
     "status": "up",
-    "uptime": "96.39%",
+    "uptime": "96.40%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.39%",
+    "uptimeYear": "96.40%",
     "time": 740,
     "timeDay": 0,
     "timeWeek": 1050,
@@ -2386,11 +2386,11 @@
     "url": "https://searx.thefloatinglab.world/",
     "icon": "https://icons.duckduckgo.com/ip3/searx.thefloatinglab.world.ico",
     "slug": "searx-thefloatinglab-world",
-    "status": "up",
+    "status": "down",
     "uptime": "99.34%",
-    "uptimeDay": "88.76%",
-    "uptimeWeek": "91.65%",
-    "uptimeMonth": "96.24%",
+    "uptimeDay": "88.38%",
+    "uptimeWeek": "91.64%",
+    "uptimeMonth": "96.27%",
     "uptimeYear": "99.34%",
     "time": 648,
     "timeDay": 684,
@@ -2398,7 +2398,7 @@
     "timeMonth": 612,
     "timeYear": 615,
     "dailyMinutesDown": {
-      "2026-12-06": 34,
+      "2026-12-06": 12,
       "2026-12-07": 85,
       "2026-12-08": 146,
       "2026-12-09": 142,
@@ -2413,7 +2413,7 @@
       "2026-12-18": 63,
       "2026-12-19": 81,
       "2026-12-20": 138,
-      "2026-12-21": 123
+      "2026-12-21": 132
     }
   },
   {
@@ -2484,7 +2484,7 @@
     "status": "up",
     "uptime": "97.23%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "90.01%",
+    "uptimeWeek": "90.18%",
     "uptimeMonth": "96.56%",
     "uptimeYear": "97.23%",
     "time": 1239,
@@ -2974,7 +2974,7 @@
       "2026-04-01": 9,
       "2026-09-12": 474,
       "2026-09-13": 62,
-      "2026-12-21": 1118,
+      "2026-12-21": 1134,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -3078,7 +3078,7 @@
     "status": "down",
     "uptime": "96.04%",
     "uptimeDay": "16.94%",
-    "uptimeWeek": "42.95%",
+    "uptimeWeek": "42.79%",
     "uptimeMonth": "86.46%",
     "uptimeYear": "96.04%",
     "time": 919,
@@ -3113,7 +3113,7 @@
       "2026-12-18": 1202,
       "2026-12-19": 1218,
       "2026-12-20": 1201,
-      "2026-12-21": 925
+      "2026-12-21": 942
     }
   },
   {
@@ -3374,7 +3374,7 @@
     "uptime": "90.32%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "90.54%",
+    "uptimeMonth": "90.55%",
     "uptimeYear": "90.32%",
     "time": 811,
     "timeDay": 0,
