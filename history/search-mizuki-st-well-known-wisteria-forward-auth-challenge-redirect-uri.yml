@@ -1,7 +1,7 @@
 url: https://search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=/
-status: up
-code: 200
-responseTime: 634
-lastUpdated: 2026-12-25T03:03:40.927Z
+status: down
+code: 502
+responseTime: 629
+lastUpdated: 2026-12-25T15:47:26.801Z
 startTime: 2026-12-17T23:17:18.587Z
 generator: Upptime <https://github.com/upptime/upptime>
