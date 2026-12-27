@@ -1,7 +1,7 @@
 url: https://searxng.wuemeli.com/
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-27T12:03:59.336Z
+status: up
+code: 200
+responseTime: 606
+lastUpdated: 2026-12-27T12:25:15.179Z
 startTime: 2026-06-01T14:12:53.044Z
 generator: Upptime <https://github.com/upptime/upptime>
