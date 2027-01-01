@@ -1,7 +1,7 @@
 url: https://search.inetol.net/
-status: up
-code: 200
-responseTime: 466
-lastUpdated: 2027-01-01T19:00:47.669Z
+status: down
+code: 502
+responseTime: 1249
+lastUpdated: 2027-01-01T19:41:07.057Z
 startTime: 2023-11-01T23:00:48.084Z
 generator: Upptime <https://github.com/upptime/upptime>
