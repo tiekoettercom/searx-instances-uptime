@@ -550,8 +550,8 @@ sites:
       - 429
     headers:
       - 'User-Agent: SearX and SearXNG instances uptime checker @ github.com/tiekoettercom/searx-instances-uptime'
-  - name: search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=
-    url: https://search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=/
+  - name: search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=%2F
+    url: https://search.mizuki.st/.well-known/wisteria/forward_auth/challenge?redirect_uri=%2F/
     expectedStatusCodes:
       - 200
       - 429
